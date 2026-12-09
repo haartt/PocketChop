@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/PocketChopICON-iOS-Default-1024@1x.png" alt="PocketChop app icon" width="128">
+  <img src="assets/PocketChop-header.png" alt="PocketChop on iPhone and iPad">
 </p>
 
 # PocketChop
@@ -7,12 +7,6 @@
 **Turn any track into an instrument.** Chop, play, sequence and record — a pocket sampler for iPhone and iPad.
 
 This repository hosts the PocketChop website: app info, support contact, and the privacy policy (see https://haartt.github.io/PocketChop/).
-
-<p align="center">
-  <img src="assets/iPhone17pro7.png" alt="PocketChop on iPhone" height="420">
-  &nbsp;
-  <img src="assets/iPad13_dark.png" alt="PocketChop on iPad, dark theme" height="420">
-</p>
 
 ## Features
 
