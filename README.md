@@ -4,8 +4,9 @@
 
 # PocketChop
 
-This was my winning submission for the Swift Student Challenge 2026. Now it's available on App Store, for free. 
-(App Store: https://apps.apple.com/it/app/pocketchop/id6770474050?l=en-GB)
+This was my winning submission for the Swift Student Challenge 2026. Now it's available on App Store, for free.
+
+[![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/it/app/pocketchop/id6770474050?l=en-GB)
 
 **Turn any track into an instrument.** Chop, play, sequence and record — a pocket sampler for iPhone and iPad.
 
