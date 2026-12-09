@@ -2,7 +2,7 @@
   <img src="assets/icon.png" width="128" alt="PocketChop app icon">
 </p>
 
-# PocketChop (WWDC 2026 Winner)
+# PocketChop
 
 **Turn any track into an instrument.** Chop, play, sequence and record — a pocket sampler for iPhone and iPad.
 
