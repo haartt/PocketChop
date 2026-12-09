@@ -4,8 +4,8 @@
 
 # PocketChop
 
-This was my winning submission for the Swift Student Challenge 2026. Now it's available on App Store, for free! [
-](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/it/app/pocketchop/id6770474050&ved=2ahUKEwi3hJbllcaYAxUf-QIHHbN1AusQFnoECB4QAQ&usg=AOvVaw0Tfb1EZDzGRFCU0cxRtirC)
+This was my winning submission for the Swift Student Challenge 2026. Now it's available on App Store, for free! (App Store: https://apps.apple.com/it/app/pocketchop/id6770474050?l=en-GB)
+
 **Turn any track into an instrument.** Chop, play, sequence and record — a pocket sampler for iPhone and iPad.
 
 This repository hosts the PocketChop website: app info, support contact, and the privacy policy (see https://haartt.github.io/PocketChop/).
