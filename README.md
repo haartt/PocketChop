@@ -1,28 +1,36 @@
 <p align="center">
-  <img src="assets/icon.png" width="128" alt="PocketChop app icon">
+  <img src="assets/PocketChopICON-iOS-Default-1024@1x.png" alt="PocketChop app icon" width="128">
 </p>
 
 # PocketChop
 
 **Turn any track into an instrument.** Chop, play, sequence and record — a pocket sampler for iPhone and iPad.
 
-<table align="center">
-  <tr>
-    <td><img src="assets/ipad.png" width="360" alt="PocketChop on iPad"></td>
-    <td><img src="assets/iphone.png" width="222" alt="PocketChop on iPhone — FX and envelope panel"></td>
-  </tr>
-</table>
-
 This repository hosts the PocketChop website: app info, support contact, and the privacy policy (see https://haartt.github.io/PocketChop/).
+
+<p align="center">
+  <img src="assets/iPhone17pro7.png" alt="PocketChop on iPhone" height="420">
+  &nbsp;
+  <img src="assets/iPad13_dark.png" alt="PocketChop on iPad, dark theme" height="420">
+</p>
 
 ## Features
 
-- **Waveform chopping** — drag to slice, pinch to zoom, up to 16 chops per sample
-- **16 pads** with per-pad attack, release, low-pass filter, level, delay, reverb and pitch
-- **Pattern sequencer** with count-in, up to 8 patterns per session, adjustable loop length and BPM
+- **Waveform chopping** — drag to slice, pinch to zoom, up to 24 chops per sample
+- **24 low-latency pads** with per-pad attack, release, low-pass filter, level, delay, reverb, pitch and time-stretch — all at once in a 6×4 grid, or 8 big pads across three banks
+- **Scenes** — up to 8 pattern + chop-layout snapshots per session; switch them live, and export any scene as an M4A beat
+- **Pattern sequencer** with on-beat count-in, adjustable loop length or free-length ∞ recording, and BPM from 40 to 240
 - **Record** your full mix to M4A, or capture raw audio with the field recorder
+- **Play it your way** — touch, typing keyboard, or MIDI controllers, wired or Bluetooth
 - **Sessions** — save everything and pick up where you left off
 - No account. No subscription.
+
+## Accessibility
+
+- **VoiceOver** — pads, transport, tempo, knobs and scenes are labelled; tempo and knobs adjust with a swipe up or down
+- **Reduce Animations** — turns off the pads' press, glow and tilt animations
+- **Light and dark themes** — follows the system appearance, or pin either theme
+- **Play without the touch screen** — from a typing keyboard or any MIDI controller
 
 ## Privacy Policy
 
